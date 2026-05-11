@@ -33,7 +33,7 @@ class BookingProvider extends ChangeNotifier {
     required String passengerName,
     required String passengerPhone,
     required String bookingType,
-    String? agentId,
+    String? agentId, required int seatNumber,
   }) async {
     try {
       _isBooking = true;

@@ -24,6 +24,7 @@ class TicketCard extends StatelessWidget {
   final String ticketCode;
   final String bookingType;
   final String busCompany;
+  final int seatNumber;
 
   const TicketCard({
     super.key,
@@ -34,6 +35,7 @@ class TicketCard extends StatelessWidget {
     required this.ticketCode,
     required this.bookingType,
     required this.busCompany,
+    required this.seatNumber,
   });
 
   @override
